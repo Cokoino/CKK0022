@@ -6,4 +6,4 @@ Cokoino 4 DOF arm for ESP32C3
 - Then,there will pop up a download task which named"CKK0017-main".
 - You will get a "CKK0017-main"ZIP file in your computer when the download task is finished, - ! Unzip the ZIP file instead of opening the file in the ZIP file directly. 
 - ! Do not move, delete or rename files in the folder just unzipped.
--  ![Image text](https://github.com/Cokoino/Image/blob/main/CKK0017.png)
+-  ![Image text](https://github.com/Cokoino/Image/blob/main/CKK0022.png)
